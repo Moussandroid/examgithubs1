@@ -1,0 +1,77 @@
+body{
+    display: flex;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+    background-color: gray;
+    color: white;
+}
+.Calculatrice{
+    background-color: black;
+    border-radius: 15px;
+    width: 300px;
+    padding: 20px;
+    margin-top: 110px;
+}
+.texte{
+    border-radius: 100%;
+    background-color: rgb(141,96,96);
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.ecran{
+    background-color: gray;
+    width: 98%;
+    border-radius: 3px;
+    height: 75px;
+    color: white;
+    text-align: right;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+.boutons{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);/*pour repeter les colonnes sur une ligne(fraction)*/
+    gap: 15px;
+}
+button{
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+.gray{
+    background-color: rgb(158, 155, 155);
+}
+.orange{
+    background-color: orange;
+    color: white;
+}
+.chiffre{
+    background-color: rgb(48, 47, 47);
+    color: white;
+    font-weight: bold;
+}
+.zero{
+    grid-column: span 2;/*pour prendre 2 colonnes et espacer le 0 et le point*/
+    width: 100%;
+    border-radius: 50px;
+    text-align: left;
+    padding-left: 20px;
+}
+.gray:hover{/*les hover permettent de changer la couleur quand on met le curseur dessus*/
+    background-color: white;
+}
+.orange:hover{
+    background-color: rgb(103, 91, 91);
+}
+.chiffre:hover{
+    background-color: rgb(132, 128, 128);
+    background-color: aliceblue;
+}
